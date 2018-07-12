@@ -38,8 +38,7 @@ public class Array_01
     }
 }
 
-
-**OUTPUT**
+OUTPUT
 ENTER 10 ELEMENTS
 1 2 3 4 5 6 7 8 9 10
 Maximum value:10
