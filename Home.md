@@ -3,7 +3,7 @@ Welcome to the java-program-max-and-min-number-using-array-of-10-elements wiki!
 java program to find maximum and minimum number from array of 10 elements..
 
 # JAVA PROGRAM
-## 
+
 import java.util.Scanner;
 public class Array_01
 {
